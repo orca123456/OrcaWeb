@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orca Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <img src="ssaw.png" alt="Orca Logo" /> <span>Orca</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to My Portfolio</h1>
+                <p class="tagline">Coding ideas into reality. Creative, Reliable, Unique.</p>
+                <a href="#contact" class="cta">Let's work together!</a>
+            </div>
+        </section>
+        <section id="about" class="about-me">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div>
+                    <img src="ORCA.jpg" alt="Orca Monogram" class="profile-img" />
+                </div>
+                <div>
+                    <p>Hi, I'm <strong>Orca</strong>! I'm passionate about web development, design, and solving real-world problems through code. I enjoy exploring new technologies, building engaging user experiences, and collaborating on creative projects.</p>
+                    <h3>Skills & Interests</h3>
+                    <ul class="skills-list">
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>React, Node.js</li>
+                        <li>Open Source Contributor</li>
+                        <li>Photography & Animation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-cards">
+                <div class="project-card">
+                    <img src="lkk.png" alt="Project 1 Thumbnail" />
+                    <h3>TaskFlow App</h3>
+                    <p>A sleek productivity web app to organize daily tasks and goals. Role: Full-stack developer.<br>
+                    <strong>Tools:</strong> React, Express, MongoDB</p>
+                </div>
+                <div class="project-card">
+                    <img src="ss.jpg" alt="Project 2 Thumbnail" />
+                    <h3>Portfolio Anim8</h3>
+                    <p>Animated personal portfolio template with interactive transitions.<br>
+                    <strong>Tools:</strong> HTML, CSS Grid, Vanilla JS</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <form id="contactForm" novalidate>
+                <div class="form-row">
+                    <input type="text" name="name" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-row">
+                    <input type="email" name="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-row">
+                    <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="cta">Send Message</button>
+                <div id="formMsg"></div>
+            </form>
+            <div class="contact-links">
+                <a href="mailto:orca123456@jmc.edu.ph.com">denmarkorca6@gmail.com</a> |
+                <a href="https://github.com/orca123456" target="_blank">GitHub</a> |
+                <a href="https://twitter.com/orca123456" target="_blank">Twitter</a>
+            </div>
+        </section>
+        <section class="testimonials">
+            <h2>What Others Say</h2>
+            <div class="testimonial-list">
+                <blockquote>
+                    "Orca is a creative developer who always delivers more than expected." <br>
+                    <cite>- Kent C.</cite>
+                </blockquote>
+                <blockquote>
+                    "Professional, reliable, and quick to adapt. Highly recommended!" <br>
+                    <cite>- Mike B.</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Orca. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
